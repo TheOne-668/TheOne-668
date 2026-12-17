@@ -1,4 +1,4 @@
-# 🖤 TheOne
+# ❤️ TheOne
 
 > Building Virtual Library — a virtual media library for Emby.
 
