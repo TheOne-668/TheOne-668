@@ -10,6 +10,7 @@
 |---|---|
 | 🎬 [Virtual Library](https://github.com/TheOne-668/virtual-library) | Emby 虚拟影视库：三模式挂载、多用户、智能片单，Docker 一键部署 |
 | 🔗 [MpTtdLink](https://github.com/TheOne-668/MpTtdLink) | MoviePilot × TgtoDrive 联动：海报墙、缺集补全、智能洗版 |
+| 🔄 [Emby精准刷新增强](https://github.com/TheOne-668/MP-EmbyRefreshPlus) | MoviePilot 整理完成后精准通知 Emby 刷新对应路径，免扫全库，带回查重试 |
 | 📺 [SubscribeAssistantPlus](https://github.com/TheOne-668/SubscribeAssistantPlus) | 订阅助手（自用版）：订阅全生命周期管理 |
 | 🩺 [MediaInfoKeeper](https://github.com/TheOne-668/MediaInfoKeeper) | Emby 媒体信息持久化插件（fork） |
 
